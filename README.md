@@ -20,7 +20,7 @@ Product design, prototype development, and R&D for B2B clients, including custom
 
 ## Viral AI car evolution videos
 
-In 2023, Hoss Design USA pioneered AI-generated "car evolution" videos, which show iconic brands morphing through their history. The series went viral on TikTok and was shared widely, including by GenAI Works on LinkedIn.
+In early 2023, before most people knew what generative AI was, Hoss Design USA pioneered AI-generated "car evolution" videos, which show iconic brands morphing through their history. The series went viral on TikTok and was shared widely, including by GenAI Works on LinkedIn.
 
 - [Mercedes Evolution](https://www.tiktok.com/@hossdesignusa/video/7215365323149561130) (Mar 2023): about 40.9M views and 3.3M likes
 - BMW Evolution (Mar 2023): about 13.8M views
