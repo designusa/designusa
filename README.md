@@ -2,7 +2,7 @@
 
 **Product design, prototyping, and custom vehicle design from Fort Lauderdale, Florida.**
 
-I'm Hossein "Hoss" Alavi, founder of [Hoss Design USA](https://hossdesignusa.com), a product design and R&D studio founded in 2019. I bring 20+ years of industrial and mechanical design experience to B2B clients, with a focus on cars and trucks: wide body kits, exterior accessories, and dash and interior parts for custom shops.
+I'm Hoss Alavi, founder of [Hoss Design USA](https://hossdesignusa.com), a product design and R&D studio founded in 2019. I bring 20+ years of industrial and mechanical design experience to B2B clients, with a focus on cars and trucks: wide body kits, exterior accessories, and dash and interior parts for custom shops.
 
 ## Projects
 
