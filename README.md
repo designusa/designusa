@@ -18,6 +18,14 @@ A mobile EV wireless charging robot that drives itself to a parked electric vehi
 ### 🛠️ [Hoss Design USA](https://hossdesignusa.com)
 Product design, prototype development, and R&D for B2B clients, including custom car and truck body kits, exterior accessories, and dash and interior parts.
 
+## Viral AI car evolution videos
+
+In 2023, Hoss Design USA pioneered AI-generated "car evolution" videos, which show iconic brands morphing through their history. The series went viral on TikTok and was shared widely, including by GenAI Works on LinkedIn.
+
+- [Mercedes Evolution](https://www.tiktok.com/@hossdesignusa/video/7215365323149561130) (Mar 2023): about 40.9M views and 3.3M likes
+- BMW Evolution (Mar 2023): about 13.8M views
+- BMW Interior Evolution, part 2 (May 2023): about 12.9M views
+
 ## Tools and tech
 
 three.js · WebGL · JavaScript · CAD and 3D modeling · mechanical and electromechanical design · robotics · AI coding agents
@@ -25,6 +33,8 @@ three.js · WebGL · JavaScript · CAD and 3D modeling · mechanical and electro
 ## Find me
 
 - Website: [hossdesignusa.com](https://hossdesignusa.com)
+- Instagram: [@hossdesignusa](https://www.instagram.com/hossdesignusa/)
+- TikTok: [@hossdesignusa](https://www.tiktok.com/@hossdesignusa)
 - X: [@astrodrift_x](https://x.com/astrodrift_x)
 - Contact: hoss@hossdesignusa.com
 
